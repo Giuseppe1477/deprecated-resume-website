@@ -1,5 +1,5 @@
-# My Website
-Visit the URL: https://gcelentano.com/ to see the website live
-or feel free to browse through the repo to see behind the scenes
+# Giuseppe Celentano's portfolio (retired)
 
--Giuseppe Celentano
+This repository preserves the source and assets for my former Jekyll portfolio.
+Please keep GitHub Pages disabled here. The replacement site will deploy to
+Cloudflare from a separate repository.
